@@ -15,44 +15,17 @@
 
 ## 🛠️ Technical Skills
 
+
 ### 💻 Programming Languages
-
-
-\
-
 
 ### ⚙️ Backend Development
 
-
-
-
-\
-
-
 ### 🎨 Frontend Development
-
-
-
-\
-
 
 ### 🗄️ Database
 
-\
-
-
 ### 🔧 Tools & Technologies
 
-
-
-
-
-
-
-\
-
-
----
 
 ## 🚀 Featured Projects
 
@@ -95,39 +68,57 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=DebashisTech&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DebashisTech\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180"/>
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DebashisTech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DebashisTech\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/>
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DebashisTech&show_icons=true&theme=tokyonight&hide_border=true" height="180"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DebashisTech&layout=compact&theme=tokyonight&hide_border=true" height="180"/>
+</p>
 
 ---
 
 ## 🔥 GitHub Contribution Streak
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=DebashisTech&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DebashisTech\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DebashisTech&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=DebashisTech&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=DebashisTech\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=DebashisTech&theme=tokyonight&no-frame=true&row=1&column=6"/>
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/debashispalai](https://www.linkedin.com/in/debashispalai)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://github.com/DebashisTech](https://github.com/DebashisTech)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="mailto\:palaidebashis07\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/debashispalai">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/DebashisTech">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="mailto:palaidebashis07@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
 
-📧 **Email:** [palaidebashis07@gmail.com](mailto\:palaidebashis07@gmail.com)
+📧 **Email:** [palaidebashis07@gmail.com](mailto:palaidebashis07@gmail.com)
 
 💼 **LinkedIn:** [linkedin.com/in/debashispalai](https://www.linkedin.com/in/debashispalai)
 
 ---
 
-\<p align="center">
-&#x20; ⭐ \<b>Thanks for visiting my GitHub profile!\</b> ⭐
-&#x20; \<br/>
+<p align="center">
+  ⭐ <b>Thanks for visiting my GitHub profile!</b> ⭐
+  <br/>
+  💡 <i>"Think. Code. Debug. Improve. Repeat."</i>
+</p>
+
 &#x20; 💡 \<i>"Think. Code. Debug. Improve. Repeat."\</i>
 \</p>
