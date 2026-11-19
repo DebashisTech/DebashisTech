@@ -1,27 +1,133 @@
-# 💫 About Me:
-👋 Hi, I’m Debashis Palai<br>💻 I’m a Fullstack Developer<br>🌱 I love to explore and learn about next-generation tech.<br>🧑‍💻 I have a huge fascination towards the Java Technology.
+# 👋 Hi, I'm Debashis Palai
 
+### 💻 Java Full Stack Developer | ☕ Java | 🌱 Spring Boot | 🔗 REST APIs | 🗄️ MySQL
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/debashispalai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:palaidebashis07@gmail.com) 
+🚀 Passionate Java Developer who loves building scalable backend applications and solving real-world problems through code.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaFX](https://img.shields.io/badge/javafx-%23FF0000.svg?style=for-the-badge&logo=javafx&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=DebashisTech&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=DebashisTech&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=DebashisTech&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=DebashisTech&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=DebashisTech&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- 🎓 B.Tech in Computer Science & Engineering
+- ☕ Strong foundation in Core Java, OOPs and Java 8+
+- 🌱 Learning and exploring Spring Boot, Hibernate and Microservices
+- 🔭 Building real-world applications using Java and Spring Boot
+- 💡 Interested in Backend Development, REST API Design and Database Management
+- 🎯 Actively looking for opportunities as a Java Developer / Java Full Stack Developer
 
 ---
-[![](https://visitcount.itsvg.in/api?id=DebashisTech&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+
+
+\
+
+
+### ⚙️ Backend Development
+
+
+
+
+\
+
+
+### 🎨 Frontend Development
+
+
+
+\
+
+
+### 🗄️ Database
+
+\
+
+
+### 🔧 Tools & Technologies
+
+
+
+
+
+
+
+\
+
+
+---
+
+## 🚀 Featured Projects
+
+### 🌦️ 1. Client & Weather Management REST API
+
+**Tech Stack:** Java 17 | Spring Boot | Spring Data JPA | Hibernate | MySQL | Spring AOP | Spring Events | Swagger
+
+- 🚀 Developed RESTful APIs using Controller-Service-Repository architecture.
+- 🔄 Implemented CRUD operations for Client and WeatherReport entities.
+- 🔐 Built OTP-based email verification with retry limits, caching and custom exception handling.
+- 📊 Implemented Spring AOP for centralized logging and application monitoring.
+- ⚡ Used Spring Events and asynchronous listeners for email notifications and audit logging.
+- 🔗 Integrated RestTemplate for internal microservice communication.
+- 📖 Documented APIs using Swagger.
+
+🔗 [**View Project on GitHub**](https://github.com/DebashisTech/Client-Weather-API)
+
+### 🏦 2. Bank Management System
+
+**Tech Stack:** Java | Java Swing | JDBC | MySQL
+
+- 💻 Developed a desktop-based banking application using Java Swing.
+- 💰 Implemented deposit, withdrawal and balance inquiry functionality.
+- 🧾 Added mini-statement generation.
+- 🗄️ Integrated MySQL database using JDBC.
+- 🧩 Applied OOP principles including Encapsulation, Inheritance and Abstraction.
+
+🔗 [**View Project on GitHub**](https://github.com/DebashisTech/Bank-Management-System)
+
+### 🧑‍💻 3. Java Programming Practice
+
+**Tech Stack:** Core Java | Arrays | Strings | Collections
+
+- 🧠 Practicing Java programming fundamentals and logical problem-solving.
+- 🔢 Solving array and string-based coding problems.
+- 📚 Exploring Java Collections Framework.
+- 🎯 Improving coding skills through regular practice.
+
+🔗 [**View Project on GitHub**](https://github.com/DebashisTech/Java-Programming-Practice)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=DebashisTech&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DebashisTech\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="180"/>
+&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DebashisTech&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DebashisTech\&layout=compact\&theme=tokyonight\&hide_border=true)" height="180"/>
+\</p>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=DebashisTech&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=DebashisTech\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=DebashisTech&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=DebashisTech\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" /> \</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/debashispalai](https://www.linkedin.com/in/debashispalai)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)"/>   \</a>   \<a href="[https://github.com/DebashisTech](https://github.com/DebashisTech)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)"/>   \</a>   \<a href="mailto\:palaidebashis07\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)"/>   \</a> \</p>
+
+📧 **Email:** [palaidebashis07@gmail.com](mailto\:palaidebashis07@gmail.com)
+
+💼 **LinkedIn:** [linkedin.com/in/debashispalai](https://www.linkedin.com/in/debashispalai)
+
+---
+
+\<p align="center">
+&#x20; ⭐ \<b>Thanks for visiting my GitHub profile!\</b> ⭐
+&#x20; \<br/>
+&#x20; 💡 \<i>"Think. Code. Debug. Improve. Repeat."\</i>
+\</p>
