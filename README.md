@@ -1,3 +1,36 @@
+<p align="center">
+  <img width="100%" alt="header" src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,100:2C2255&height=220&section=header&text=Debashis%20Palai&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer&descAlignY=58&descSize=18" />
+</p>
+
+<p align="center">
+  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=ED8B00&center=true&vCenter=true&width=700&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+REST+APIs+%7C+MySQL;Building+scalable+backend+applications;Open+to+Java+Developer+opportunities" />
+</p>
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=DebashisTech&label=Profile%20Views&color=2C2255&style=plastic" />
+  <img alt="Followers" src="https://img.shields.io/github/followers/DebashisTech?style=plastic&logo=github&logoColor=white&color=181717" />
+  <img alt="Open to work" src="https://img.shields.io/badge/Status-Open%20to%20Work-6DB33F?style=plastic" />
+</p>
+
+<p align="center">
+  <a href="#about"><img alt="About" src="https://img.shields.io/badge/About-ED8B00?style=for-the-badge" /></a>
+  <a href="#skills"><img alt="Skills" src="https://img.shields.io/badge/Skills-6DB33F?style=for-the-badge" /></a>
+  <a href="#projects"><img alt="Projects" src="https://img.shields.io/badge/Projects-4479A1?style=for-the-badge" /></a>
+  <a href="#stats"><img alt="Stats" src="https://img.shields.io/badge/Stats-2C2255?style=for-the-badge" /></a>
+  <a href="#contact"><img alt="Contact" src="https://img.shields.io/badge/Contact-0A66C2?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="Java" src="https://img.shields.io/badge/Java-17-ED8B00?style=plastic&logo=openjdk&logoColor=white" />
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=plastic&logo=springboot&logoColor=white" />
+  <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=plastic&logo=hibernate&logoColor=white" />
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=plastic&logo=mysql&logoColor=white" />
+  <img alt="Maven" src="https://img.shields.io/badge/Maven-C71A36?style=plastic&logo=apachemaven&logoColor=white" />
+  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=plastic&logo=git&logoColor=white" />
+  <img alt="Eclipse" src="https://img.shields.io/badge/Eclipse-2C2255?style=plastic&logo=eclipseide&logoColor=white" />
+</p>
+
+
 # 👋 Hi, I'm Debashis Palai
 
 ### 💻 Java Full Stack Developer | ☕ Java | 🌱 Spring Boot | 🔗 REST APIs | 🗄️ MySQL
@@ -94,31 +127,24 @@
 
 ---
 
-## 🌐 Connect With Me
+<hr/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/debashispalai">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="https://github.com/DebashisTech">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  <b>⭐ Thanks for visiting my GitHub profile! ⭐</b><br/>
+  <i>"Think. Code. Debug. Improve. Repeat."</i>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/debashispalai/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=plastic&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:palaidebashis07@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img alt="Email" src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=plastic&logo=gmail&logoColor=white" />
   </a>
+  <a href="https://github.com/DebashisTech">
+    <img alt="GitHub" src="https://img.shields.io/badge/GitHub-DebashisTech-181717?style=plastic&logo=github&logoColor=white" />
+  </a>
+  <img alt="Made with Java" src="https://img.shields.io/badge/Made%20with-Java%20%26%20Spring%20Boot-ED8B00?style=plastic&logo=openjdk&logoColor=white" />
 </p>
 
-📧 **Email:** [palaidebashis07@gmail.com](mailto:palaidebashis07@gmail.com)
-
-💼 **LinkedIn:** [linkedin.com/in/debashispalai](https://www.linkedin.com/in/debashispalai)
-
----
-
-<p align="center">
-  ⭐ <b>Thanks for visiting my GitHub profile!</b> ⭐
-  <br/>
-  💡 <i>"Think. Code. Debug. Improve. Repeat."</i>
-</p>
-
-&#x20; 💡 \<i>"Think. Code. Debug. Improve. Repeat."\</i>
-\</p>
+<img width="100%" alt="footer" src="https://capsule-render.vercel.app/api?type=waving&color=0:ED8B00,100:2C2255&height=120&section=footer" />
